@@ -1,14 +1,14 @@
 # SEO & GEO Skills
 
-Fifteen short skill files that give an AI coding agent what it does not already know about SEO and generative AI search: Google's official guidance, dated policy changes, project thresholds, and hard boundaries. Nothing the model can work out on its own.
+Twenty-three focused skill files that give an AI coding agent what it does not already know about SEO, generative AI search (GEO), metadata, site architecture, performance, content strategy, and platform optimization (App Store, LinkedIn, YouTube, Next.js, WordPress).
 
 ## Install
 
 ```bash
-cp -r seo-geo-skills/ my-project/.agents/
+cp -r seo-skills/ my-project/.agents/
 ```
 
-Agents that read `AGENTS.md` (Claude Code, Codex, Cursor, Windsurf and others) load the table and open one skill per task.
+Agents that read `AGENTS.md` (Google Antigravity, Claude Code, OpenAI Codex, Gemini, Cursor, Windsurf and others) load the table and open one skill per task.
 
 ## How it works
 
@@ -18,23 +18,31 @@ Agents that read `AGENTS.md` (Claude Code, Codex, Cursor, Windsurf and others) l
 
 | Skill | Use it for |
 |-------|-----------|
-| `seo/` | Entry point. Shared rules, dated-facts reference, checker scripts. |
-| `seo-audit/` | Site or page audit with evidence-based findings. |
-| `seo-technical/` | Crawling, AI crawler tokens, indexing, JS rendering, sitemaps, CWV. |
-| `seo-content/` | Writing, auditing, refreshing, planning, keywords, E-E-A-T, snippets. |
-| `seo-schema/` | JSON-LD, with the deprecated and restricted type list. |
-| `seo-geo/` | AI Overviews, AI Mode, ChatGPT, Perplexity. Google's guidance and the myths table. |
-| `seo-programmatic/` | Pages at scale: feasibility test and quality gates. |
-| `seo-hreflang/` | International sites. |
-| `seo-images/` | Image SEO and performance. |
-| `seo-competitor-pages/` | "X vs Y", alternatives, roundups. |
-| `seo-forensic-incident-response/` | Sudden traffic drops. |
-| `seo-dataforseo/` | Live data when the DataForSEO MCP server is connected. |
-| `nextjs-seo-indexing/` | Next.js specifics. |
-| `youtube-seo-optimizer/` | Video, podcast and Shorts metadata. |
-| `local-legal-seo-audit/` | Law firms and legal professionals with a local presence. |
+| `skills/seo/` | Entry point. Shared rules, dated-facts reference, checker scripts. |
+| `skills/seo-audit/` | Site or page audit with evidence-based findings. |
+| `skills/seo-technical/` | Crawling, AI crawler tokens, indexing/GSC triage, JS rendering, sitemaps, CWV. |
+| `skills/seo-metadata/` | HTML metadata, canonicals, Open Graph, Twitter cards, social preview debugging. |
+| `skills/seo-site-architecture/` | Site hierarchy, URL patterns, breadcrumbs, internal linking, Mermaid sitemaps. |
+| `skills/seo-performance/` | Lighthouse/PageSpeed 4-pillar audit, LCP/INP/CLS fixes, security headers. |
+| `skills/seo-content/` | Writing, auditing, refreshing, planning, keywords, E-E-A-T, snippets. |
+| `skills/seo-content-strategy/` | Topic clusters, editorial roadmaps, keyword extraction, brand voice, headless CMS. |
+| `skills/seo-schema/` | JSON-LD templates, with the deprecated and restricted type list. |
+| `skills/seo-geo/` | AI Overviews, AI Mode, ChatGPT, Perplexity. Google's guidance and the myths table. |
+| `skills/seo-programmatic/` | Pages at scale: feasibility test and quality gates. |
+| `skills/seo-hreflang/` | International sites. |
+| `skills/seo-images/` | Image SEO and performance. |
+| `skills/seo-competitor-pages/` | "X vs Y", alternatives, roundups. |
+| `skills/seo-growth-tools/` | Engineering-as-marketing free tools and organic acquisition loops. |
+| `skills/seo-forensic-incident-response/` | Sudden traffic drops. |
+| `skills/seo-dataforseo/` | Live data when the DataForSEO MCP server is connected. |
+| `skills/nextjs-seo-indexing/` | Next.js specifics. |
+| `skills/wordpress-seo-migration/` | React/HTML/Next.js to SEO-preserving WordPress theme conversion. |
+| `skills/youtube-seo-optimizer/` | Video, podcast and Shorts metadata. |
+| `skills/app-store-optimization/` | Apple App Store & Google Play Store ASO toolkit and Python scripts. |
+| `skills/linkedin-seo/` | LinkedIn profile SEO audits and post/carousel/newsletter scripts. |
+| `skills/local-legal-seo-audit/` | Law firms and legal professionals with a local presence. |
 
-`seo/references/google-updates.md` holds the facts that changed recently (INP replaced FID, HowTo and FAQ rich results, JavaScript SEO clarifications, scaled content abuse, what Google ignores for AI features). Check it when a date or threshold matters.
+`skills/seo/references/google-updates.md` holds the facts that changed recently (INP replaced FID, HowTo and FAQ rich results, JavaScript SEO clarifications, scaled content abuse, what Google ignores for AI features). Check it when a date or threshold matters.
 
 ## Example prompts
 
