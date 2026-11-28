@@ -41,6 +41,8 @@ Agents that read `AGENTS.md` (Google Antigravity, Claude Code, OpenAI Codex, Gem
 | `skills/app-store-optimization/` | Apple App Store & Google Play Store ASO toolkit and Python scripts. |
 | `skills/linkedin-seo/` | LinkedIn profile SEO audits and post/carousel/newsletter scripts. |
 | `skills/local-legal-seo-audit/` | Law firms and legal professionals with a local presence. |
+| `skills/seo-blog-writer/` | Transcripts/notes -> ranking SEO blog posts + WordPress/LinkedIn/X/Reddit rewrites (`scripts/format_for_paste.py`, `tools/ai-seo-content-studio.html`). |
+| `skills/youtube-title-generator/` | High-CTR YouTube titles from top-10% vs bottom-90% patterns (`scripts/youtube_title_analyzer.py`); pair with `youtube-seo-optimizer`. |
 
 `skills/seo/references/google-updates.md` holds the facts that changed recently (INP replaced FID, HowTo and FAQ rich results, JavaScript SEO clarifications, scaled content abuse, what Google ignores for AI features). Check it when a date or threshold matters.
 

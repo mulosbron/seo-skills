@@ -27,6 +27,8 @@ Skills for optimizing websites for Google Search and for generative AI features 
 | `skills/app-store-optimization/SKILL.md` | Apple App Store & Google Play Store ASO optimization and scoring scripts. |
 | `skills/linkedin-seo/SKILL.md` | LinkedIn profile SEO/authority audits and post/carousel/newsletter scripts. |
 | `skills/local-legal-seo-audit/SKILL.md` | Law firms, attorneys, forensic experts with a local presence. |
+| `skills/seo-blog-writer/SKILL.md` | Transcripts/notes -> ranking SEO blog posts + WordPress/LinkedIn/X/Reddit rewrites (`scripts/format_for_paste.py`, `tools/ai-seo-content-studio.html`). |
+| `skills/youtube-title-generator/SKILL.md` | High-CTR YouTube titles from top-10% vs bottom-90% patterns (`scripts/youtube_title_analyzer.py`); pair with `youtube-seo-optimizer`. |
 
 ## How to work
 
